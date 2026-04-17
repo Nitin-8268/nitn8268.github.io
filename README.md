@@ -58,7 +58,7 @@
 ---
 
 ### 🤝 Connect with the Architect
-- [cite_start]**Portfolio**: [nitn8268.github.io](https://nitn8268.github.io) [cite: 3, 63]
+- [cite_start]**Portfolio**: [nitn8268.github.io](https://nitin-8268.github.io/codexx/) [cite: 3, 63]
 - [cite_start]**LinkedIn**: [linkedin.com/in/nitin8268](https://linkedin.com/in/nitin8268) [cite: 3, 170]
 - [cite_start]**Stack Exchange**: [Computer Science Contributor](https://developers.google.com/profile/u/105323542798358383207) [cite: 133, 136]
 - [cite_start]**Email**: [nk7060646828@gmail.com](mailto:nk7060646828@gmail.com) [cite: 2, 169]
